@@ -14,16 +14,21 @@
     },
     "./dist/index.css": "./dist/index.css"
   },
+  "license": "MIT",
   "files": [
     "dist"
   ],
   "scripts": {
     "build": "tsup",
     "build:watch": "tsup --watch",
+    "prepublishOnly": "bun run build",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "test": "bun test",
     "typecheck": "tsc --noEmit"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "dependencies": {
     "clsx": "^2.1.1"
