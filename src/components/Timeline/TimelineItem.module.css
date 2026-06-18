@@ -1,0 +1,61 @@
+.item {
+  position: absolute;
+  top: 3px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: box-shadow 80ms ease;
+  z-index: 2;
+  min-width: 2px;
+}
+
+.item:hover {
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.itemSelected {
+  outline: 2px solid rgba(255, 255, 255, 0.8);
+  outline-offset: 1px;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.body {
+  position: absolute;
+  inset: 0 6px;
+  cursor: grab;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 0 4px;
+}
+
+.body:active {
+  cursor: grabbing;
+}
+
+.resizeLeft,
+.resizeRight {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 6px;
+  cursor: ew-resize;
+  z-index: 3;
+  background: transparent;
+  transition: background 80ms;
+}
+
+.resizeLeft:hover,
+.resizeRight:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.resizeLeft {
+  left: 0;
+}
+
+.resizeRight {
+  right: 0;
+}

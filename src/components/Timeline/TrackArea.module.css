@@ -1,0 +1,11 @@
+.outer {
+  flex: 1;
+  overflow: auto;
+  position: relative;
+  min-width: 0;
+}
+
+.inner {
+  position: relative;
+  min-height: 100%;
+}

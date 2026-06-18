@@ -1,0 +1,16 @@
+.ruler {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #1c2127;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  cursor: col-resize;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.rulerSvg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
